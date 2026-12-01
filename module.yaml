@@ -2,6 +2,7 @@ product: jvm/app
 
 dependencies:
     - org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0
+    - com.michael-bull.kotlin-itertools:kotlin-itertools:1.1.0
     - $compose.ui
     - $compose.desktop.currentOs
 
