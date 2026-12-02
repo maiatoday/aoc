@@ -6,8 +6,8 @@ import kotlin.system.measureTimeMillis
 
 const val dayNumber = 2
 val day = Day02
-const val dayTestAnswer1 = 35L
-const val dayTestAnswer2 = -1L
+val dayTestAnswer1 = day.expectedPart1Test
+val dayTestAnswer2 = day.expectedPart2Test
 fun main() {
 
     println("***** Day$dayNumber *****")
